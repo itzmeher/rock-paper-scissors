@@ -1,0 +1,70 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("images/bg3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family:  'Fredoka', sans-serif;;
+    color: #0e1217;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.scoreboard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin: 30px 0;
+}
+
+.scoreboard div {
+    background-color: white;
+    padding: 20px 45px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.scoreboard h2 {
+    font-size: 20px;
+    margin-top: 0;
+}
+
+.scoreboard p {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+button {
+    background-color: white;
+    border: 2px solid #cbd5e1;
+    border-radius: 15px;
+    padding: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    border-color: #64748b;
+    background-color: #e2e8f0;
+}
+
+button img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    display: block;
+}
